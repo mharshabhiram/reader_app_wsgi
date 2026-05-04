@@ -1,0 +1,17 @@
+# Luminary Reader — WSGI Edition
+# Install with: pip install -r requirements_wsgi.txt
+
+# ── Core app ──────────────────────────────────────────────────────────────────
+Flask>=3.0.0
+pypdfium2>=4.0.0
+Pillow>=10.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+rarfile>=4.0
+
+# ── WSGI servers ──────────────────────────────────────────────────────────────
+# Gunicorn — Linux/macOS, multi-process, production-grade
+gunicorn>=21.0.0
+
+# Waitress — Windows + Linux/macOS, pure-Python, no C dependencies
+waitress>=2.1.0
